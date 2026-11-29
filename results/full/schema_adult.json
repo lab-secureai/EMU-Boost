@@ -1,0 +1,194 @@
+[
+  {
+    "column": "age",
+    "bins": [
+      20.0,
+      23.0,
+      25.0,
+      28.0,
+      30.0,
+      33.0,
+      35.0,
+      37.0,
+      40.0,
+      42.0,
+      45.0,
+      48.0,
+      52.0,
+      56.0,
+      62.0
+    ]
+  },
+  {
+    "column": "workclass",
+    "categories": [
+      "?",
+      "Federal-gov",
+      "Local-gov",
+      "Private",
+      "Self-emp-inc",
+      "Self-emp-not-inc",
+      "State-gov",
+      "Without-pay"
+    ],
+    "unknown": 8
+  },
+  {
+    "column": "education-num",
+    "categories": [
+      "1",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "unknown": 16
+  },
+  {
+    "column": "marital",
+    "categories": [
+      "Divorced",
+      "Married-AF-spouse",
+      "Married-civ-spouse",
+      "Married-spouse-absent",
+      "Never-married",
+      "Separated",
+      "Widowed"
+    ],
+    "unknown": 7
+  },
+  {
+    "column": "occupation",
+    "categories": [
+      "?",
+      "Adm-clerical",
+      "Armed-Forces",
+      "Craft-repair",
+      "Exec-managerial",
+      "Farming-fishing",
+      "Handlers-cleaners",
+      "Machine-op-inspct",
+      "Other-service",
+      "Priv-house-serv",
+      "Prof-specialty",
+      "Protective-serv",
+      "Sales",
+      "Tech-support",
+      "Transport-moving"
+    ],
+    "unknown": 15
+  },
+  {
+    "column": "relationship",
+    "categories": [
+      "Husband",
+      "Not-in-family",
+      "Other-relative",
+      "Own-child",
+      "Unmarried",
+      "Wife"
+    ],
+    "unknown": 6
+  },
+  {
+    "column": "race",
+    "categories": [
+      "Amer-Indian-Eskimo",
+      "Asian-Pac-Islander",
+      "Black",
+      "Other",
+      "White"
+    ],
+    "unknown": 5
+  },
+  {
+    "column": "sex",
+    "categories": [
+      "Female",
+      "Male"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "cap-gain",
+    "bins": [
+      0.0,
+      3137.0
+    ]
+  },
+  {
+    "column": "cap-loss",
+    "bins": [
+      0.0
+    ]
+  },
+  {
+    "column": "hours",
+    "bins": [
+      20.0,
+      30.0,
+      35.0,
+      40.0,
+      45.0,
+      50.0,
+      60.0
+    ]
+  },
+  {
+    "column": "country",
+    "categories": [
+      "?",
+      "Cambodia",
+      "Canada",
+      "China",
+      "Columbia",
+      "Cuba",
+      "Dominican-Republic",
+      "Ecuador",
+      "El-Salvador",
+      "England",
+      "France",
+      "Germany",
+      "Greece",
+      "Guatemala",
+      "Haiti",
+      "Honduras",
+      "Hong",
+      "Hungary",
+      "India",
+      "Iran",
+      "Ireland",
+      "Italy",
+      "Jamaica",
+      "Japan",
+      "Laos",
+      "Mexico",
+      "Nicaragua",
+      "Outlying-US(Guam-USVI-etc)",
+      "Peru",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Puerto-Rico",
+      "Scotland",
+      "South",
+      "Taiwan",
+      "Thailand",
+      "Trinadad&Tobago",
+      "United-States",
+      "Vietnam"
+    ],
+    "unknown": 40
+  }
+]

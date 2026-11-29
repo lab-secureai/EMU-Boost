@@ -1,0 +1,6 @@
+Dataset,n_train,n_val,n_test,features,categorical,bins total,positive rate
+Adult,34189,7326,7327,12,8,131,0.238
+Bank,28831,6178,6179,19,13,141,0.114
+German,700,150,150,20,17,111,0.294
+CreditScore,3117,668,669,13,5,132,0.279
+Telco,4930,1056,1057,19,16,91,0.264

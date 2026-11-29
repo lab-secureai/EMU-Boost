@@ -1,0 +1,49 @@
+{
+  "profile": "full",
+  "stages": [
+    "audit"
+  ],
+  "datasets": [
+    "adult",
+    "bank",
+    "german",
+    "cscore",
+    "telco"
+  ],
+  "audit_runs": 10000,
+  "audit_cal": 2000,
+  "seed_count": 20,
+  "requests": 5,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "source_hashes": {
+    "run.py": "acba4bb573f66b9d8028707cec9aa8e3b434084e4ebb6903c464758371730a49",
+    "engine.py": "fcdb8406e8131107d127cdf0daa9c2873e740880308a85473f6e9a247caf93ba",
+    "data_protocol.py": "494084053d617e514472d56fdc17577a64310e233812d0c4574ffbf36081c537",
+    "dpgbdt_lib.py": "42251dba32c6f3f728c1ec1b7072aa2366ebc367254095ff6249ca5520e759bc"
+  },
+  "data_hashes": {
+    "adult-all.csv": {
+      "sha256": "21e0ea2f925a00338929a8c86c27354c72ac1c79819bcca81c7d91c3d64218c2",
+      "url": "https://raw.githubusercontent.com/jbrownlee/Datasets/master/adult-all.csv"
+    },
+    "banking.csv": {
+      "sha256": "555f0e9a89a07616c0c123500b8be17cc97818057a7db9826860f77df8d33bbf",
+      "url": "https://raw.githubusercontent.com/madmashup/targeted-marketing-predictive-engine/master/banking.csv"
+    },
+    "credit.csv": {
+      "sha256": "5c9906df163beb8c7d9c497146d3bdf210c4816401f32b488d6c10fcbff0d048",
+      "url": "https://raw.githubusercontent.com/stedy/Machine-Learning-with-R-datasets/master/credit.csv"
+    },
+    "CreditScoring.csv": {
+      "sha256": "b42d4fb62b3c1e3428b295d1f152e71ec79e003f86cfa23d7ddb1fc7ea1f624f",
+      "url": "https://raw.githubusercontent.com/gastonstat/CreditScoring/master/CreditScoring.csv"
+    },
+    "Telco-Customer-Churn.csv": {
+      "sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+      "url": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv"
+    }
+  }
+}

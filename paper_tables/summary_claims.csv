@@ -1,0 +1,11 @@
+claim,holds,evidence
+C1 exactness: all KS p > 0.01 (BV),True,min p = 0.123; no-op max p = 1.1e-08
+C1 analytic cost matches simulation (|z| < 3),True,max |z| = 1.10
+C2 exact-BV cheaper than greedy,True,"median ratio 3.0x, range 1.8-5.3x"
+C2 P(redo) BV close to TV (<= 2x),True,median P(redo)/TV = 1.64
+"C3 >= +1 AUC at cost <= 0.25 (cert-BV), per dataset x model",True,10/10 cells
+C3 cert-BV cheaper than cert-greedy,True,median 2.8x
+C4 canary cost (exact-BV) < 0.5,True,max 0.29
+C4 wall-clock speedup exact-BV > 1,True,range 1.4-9.6x
+C5 naive leaks more than no-op (median over datasets),True,"fractions [1.0, 0.96, 0.45, 1.0, 0.95]"
+C5 audit: cert-BV within mu_U bound (p > 0.01),True,min p = 0.039

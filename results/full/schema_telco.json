@@ -1,0 +1,201 @@
+[
+  {
+    "column": "gender",
+    "categories": [
+      "Female",
+      "Male"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "SeniorCitizen",
+    "categories": [
+      "0",
+      "1"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "Partner",
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "Dependents",
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "tenure",
+    "bins": [
+      1.0,
+      3.0,
+      5.0,
+      8.0,
+      12.0,
+      16.0,
+      22.0,
+      28.5,
+      35.0,
+      43.0,
+      49.0,
+      55.0,
+      61.0,
+      66.0,
+      71.0
+    ]
+  },
+  {
+    "column": "PhoneService",
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "MultipleLines",
+    "categories": [
+      "No",
+      "No phone service",
+      "Yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "InternetService",
+    "categories": [
+      "DSL",
+      "Fiber optic",
+      "No"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "OnlineSecurity",
+    "categories": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "OnlineBackup",
+    "categories": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "DeviceProtection",
+    "categories": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "TechSupport",
+    "categories": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "StreamingTV",
+    "categories": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "StreamingMovies",
+    "categories": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "Contract",
+    "categories": [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "PaperlessBilling",
+    "categories": [
+      "No",
+      "Yes"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "PaymentMethod",
+    "categories": [
+      "Bank transfer (automatic)",
+      "Credit card (automatic)",
+      "Electronic check",
+      "Mailed check"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "MonthlyCharges",
+    "bins": [
+      19.7,
+      20.4,
+      24.840625000000003,
+      35.75,
+      48.503125,
+      55.09375,
+      65.1,
+      70.55,
+      75.59375,
+      80.8,
+      85.865625,
+      90.5625,
+      95.40937500000001,
+      100.85624999999999,
+      105.859375
+    ]
+  },
+  {
+    "column": "TotalCharges",
+    "bins": [
+      51.953125,
+      115.71875,
+      233.440625,
+      370.0,
+      572.50625,
+      793.48125,
+      1027.5125,
+      1336.3000000000002,
+      1690.49375,
+      2266.925,
+      3117.178125,
+      4090.7,
+      4864.346875,
+      5707.2,
+      6653.425
+    ]
+  }
+]

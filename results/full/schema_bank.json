@@ -1,0 +1,243 @@
+[
+  {
+    "column": "age",
+    "bins": [
+      27.0,
+      29.0,
+      31.0,
+      32.0,
+      33.0,
+      35.0,
+      36.0,
+      38.0,
+      40.0,
+      42.0,
+      44.0,
+      47.0,
+      50.0,
+      53.0,
+      57.0
+    ]
+  },
+  {
+    "column": "job",
+    "categories": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "unknown": 12
+  },
+  {
+    "column": "marital",
+    "categories": [
+      "divorced",
+      "married",
+      "single",
+      "unknown"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "education",
+    "categories": [
+      "basic.4y",
+      "basic.6y",
+      "basic.9y",
+      "high.school",
+      "illiterate",
+      "professional.course",
+      "university.degree",
+      "unknown"
+    ],
+    "unknown": 8
+  },
+  {
+    "column": "default",
+    "categories": [
+      "no",
+      "unknown"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "housing",
+    "categories": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "loan",
+    "categories": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "contact",
+    "categories": [
+      "cellular",
+      "telephone"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "month",
+    "categories": [
+      "apr",
+      "aug",
+      "dec",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "unknown": 10
+  },
+  {
+    "column": "day_of_week",
+    "categories": [
+      "fri",
+      "mon",
+      "thu",
+      "tue",
+      "wed"
+    ],
+    "unknown": 5
+  },
+  {
+    "column": "campaign",
+    "bins": [
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      6.0
+    ]
+  },
+  {
+    "column": "pdays",
+    "bins": [
+      999.0
+    ]
+  },
+  {
+    "column": "previous",
+    "categories": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "unknown": 7
+  },
+  {
+    "column": "poutcome",
+    "categories": [
+      "failure",
+      "nonexistent",
+      "success"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "emp_var_rate",
+    "categories": [
+      "-0.1",
+      "-0.2",
+      "-1.1",
+      "-1.7",
+      "-1.8",
+      "-2.9",
+      "-3.0",
+      "-3.4",
+      "1.1",
+      "1.4"
+    ],
+    "unknown": 10
+  },
+  {
+    "column": "cons_price_idx",
+    "bins": [
+      92.893,
+      93.075,
+      93.2,
+      93.369,
+      93.444,
+      93.918,
+      93.994,
+      94.027,
+      94.465
+    ]
+  },
+  {
+    "column": "cons_conf_idx",
+    "bins": [
+      -47.1,
+      -46.2,
+      -42.7,
+      -42.0,
+      -41.8,
+      -36.4,
+      -36.1,
+      -34.8
+    ]
+  },
+  {
+    "column": "euribor3m",
+    "bins": [
+      0.873,
+      1.25,
+      1.291,
+      1.344,
+      1.423,
+      4.12,
+      4.855,
+      4.857,
+      4.859,
+      4.865,
+      4.959,
+      4.961,
+      4.962,
+      4.963,
+      4.965
+    ]
+  },
+  {
+    "column": "nr_employed",
+    "categories": [
+      "4963.6",
+      "4991.6",
+      "5008.7",
+      "5017.5",
+      "5023.5",
+      "5076.2",
+      "5099.1",
+      "5176.3",
+      "5191.0",
+      "5195.8",
+      "5228.1"
+    ],
+    "unknown": 11
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "column": "checking_balance",
+    "categories": [
+      "1 - 200 DM",
+      "< 0 DM",
+      "> 200 DM",
+      "unknown"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "months_loan_duration",
+    "bins": [
+      6.0,
+      9.0,
+      12.0,
+      15.0,
+      18.0,
+      21.0,
+      24.0,
+      30.0,
+      36.0,
+      48.0
+    ]
+  },
+  {
+    "column": "credit_history",
+    "categories": [
+      "critical",
+      "delayed",
+      "fully repaid",
+      "fully repaid this bank",
+      "repaid"
+    ],
+    "unknown": 5
+  },
+  {
+    "column": "purpose",
+    "categories": [
+      "business",
+      "car (new)",
+      "car (used)",
+      "domestic appliances",
+      "education",
+      "furniture",
+      "others",
+      "radio/tv",
+      "repairs",
+      "retraining"
+    ],
+    "unknown": 10
+  },
+  {
+    "column": "amount",
+    "bins": [
+      815.375,
+      989.375,
+      1202.8125,
+      1380.5,
+      1526.75,
+      1593.375,
+      1954.875,
+      2310.5,
+      2628.25,
+      3017.5,
+      3464.375,
+      3833.5,
+      5493.875,
+      6794.375,
+      8940.5
+    ]
+  },
+  {
+    "column": "savings_balance",
+    "categories": [
+      "101 - 500 DM",
+      "501 - 1000 DM",
+      "< 100 DM",
+      "> 1000 DM",
+      "unknown"
+    ],
+    "unknown": 5
+  },
+  {
+    "column": "employment_length",
+    "categories": [
+      "0 - 1 yrs",
+      "1 - 4 yrs",
+      "4 - 7 yrs",
+      "> 7 yrs",
+      "unemployed"
+    ],
+    "unknown": 5
+  },
+  {
+    "column": "installment_rate",
+    "categories": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "personal_status",
+    "categories": [
+      "divorced male",
+      "female",
+      "married male",
+      "single male"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "other_debtors",
+    "categories": [
+      "co-applicant",
+      "guarantor",
+      "none"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "residence_history",
+    "categories": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "property",
+    "categories": [
+      "building society savings",
+      "other",
+      "real estate",
+      "unknown/none"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "age",
+    "bins": [
+      23.0,
+      24.0,
+      25.0,
+      26.0,
+      28.0,
+      29.875,
+      31.1875,
+      33.5,
+      35.0,
+      37.0,
+      39.0,
+      43.0,
+      46.0,
+      50.0,
+      57.0
+    ]
+  },
+  {
+    "column": "installment_plan",
+    "categories": [
+      "bank",
+      "none",
+      "stores"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "housing",
+    "categories": [
+      "for free",
+      "own",
+      "rent"
+    ],
+    "unknown": 3
+  },
+  {
+    "column": "existing_credits",
+    "categories": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "unknown": 4
+  },
+  {
+    "column": "dependents",
+    "categories": [
+      "1",
+      "2"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "telephone",
+    "categories": [
+      "none",
+      "yes"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "foreign_worker",
+    "categories": [
+      "no",
+      "yes"
+    ],
+    "unknown": 2
+  },
+  {
+    "column": "job",
+    "categories": [
+      "mangement self-employed",
+      "skilled employee",
+      "unemployed non-resident",
+      "unskilled resident"
+    ],
+    "unknown": 4
+  }
+]
